@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    @apply box-border m-0 p-0 w-full h-svh;
+  }
+
+  [x-cloak] {
+    display: none;
+  }
+}
